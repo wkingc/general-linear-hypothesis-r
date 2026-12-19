@@ -1,7 +1,7 @@
 ---
 title: "Tests of the General Linear Hypothesis in R"
 author: "Wade K. Copeland"
-date: last-modified
+date: today
 date-format: "MMMM DD, YYYY"
 bibliography: references.bib
 output-file: index.html
@@ -107,7 +107,7 @@ datatable(
 
 @tbl-simulated-tab-summaries shows the estimated mean and variance for the outcome for each level of the categorical variable in the simulated data set.
 
-```{r simulatedTabSummaries, eval = TRUE, echo = TRUE, results = TRUE, warning = FALSE, message = FALSE}
+```{r, eval = TRUE, echo = TRUE, results = TRUE, warning = FALSE, message = FALSE}
 #| label: tbl-simulated-tab-summaries
 #| tbl-cap: "The estimated mean and variance of the outcome for each value of the categorical variable in the simulated data."
 
@@ -237,7 +237,7 @@ There are two commonly used methods for adjusting for multiple comparisons.  The
 
 @tbl-res-tab shows the inferential results after adjusting for both the FWER and FDR.
 
-```{r resTab, eval = TRUE, echo = TRUE, results = TRUE, warning = FALSE, message = FALSE}
+```{r, eval = TRUE, echo = TRUE, results = TRUE, warning = FALSE, message = FALSE}
 #| label: tbl-res-tab
 #| tbl-cap: "The results for all analyses with inferential results controlling the family-wise error rate (FWER) and false discovery rate (FDR)."
 resTab <- rbind(

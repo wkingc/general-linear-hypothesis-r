@@ -1,0 +1,19 @@
+{
+  "name": "General Linear Hypothesis in R",
+  "build": { "dockerfile": "Dockerfile" },
+  "remoteUser": "vscode",
+  "postCreateCommand": "Rscript -e 'renv::restore(prompt = FALSE)'",
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": { "label": "HTML preview" }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "openai.chatgpt",
+        "quarto.quarto",
+        "ms-vscode.live-server"
+      ]
+    }
+  }
+}
